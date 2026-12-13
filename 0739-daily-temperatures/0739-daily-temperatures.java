@@ -25,7 +25,7 @@ class Solution {
             while (!st.isEmpty() && st.peek().ele <= arr[i])  st.pop();
             // Find next  day with high temp index
             if (!st.isEmpty()) ans[i] = st.peek().indx - i;
-             else ans[i] = 0;
+            else ans[i] = 0;
         
             st.push(new Pair(i, arr[i]));
         }
